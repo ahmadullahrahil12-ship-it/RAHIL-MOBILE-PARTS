@@ -1,0 +1,12 @@
+د موبایل له لارې د APK جوړولو لارښود
+
+۱) په موبایل کې دا ZIP فایل ښکته او Extract کړئ.
+۲) په github.com کې وړیا حساب جوړ/ننوزئ.
+۳) د + تڼۍ له لارې New repository وټاکئ؛ نوم یې Rahil-Mobile-Parts کېږدئ او Public یا Private یې کړئ.
+۴) د پروژې ټول فایلونه د GitHub په repository کې د Upload files له لارې پورته کړئ. د پروژې دننه فایلونه باید د repository په اصلي ځای کې وي؛ یعنې app، .github، build.gradle.kts او settings.gradle.kts.
+۵) د پورته کولو وروسته Actions ټب ته لاړ شئ.
+۶) Build RAHIL MOBILE PARTS APK وټاکئ او Run workflow کېکاږئ.
+۷) کله چې کار بشپړ شي او شین نښه ښکاره شي، د هماغه run پاڼې لاندې Artifacts برخه کې RAHIL-MOBILE-PARTS-debug-apk ښکته کړئ.
+۸) ZIP artifact خلاص کړئ؛ app-debug.apk به پکې وي. APK په موبایل کې خلاص او Install کړئ. که Android اجازه وغواړي، د همدې فایل منېجر لپاره Install unknown apps فعال کړئ.
+
+یادونه: د پروژې د کمپایل بریا لا نه ده تایید شوې. که Actions کې سور Failed ښکاره شي، د خطا متن/سکرین‌شاټ راولېږئ. APK لا تر هغه مه نصبوی چې workflow بریالی شوی نه وي.
